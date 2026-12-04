@@ -1,9 +1,8 @@
 # tva-visualizer
 TVA Timeline visualizer for esp32-s3
 
- * =============================================================================
  * LOKI TVA TEMPORAL VISUALIZER — ESP32-S3 + 1.3" ST7789 (240x240) + Wi-Fi UI
- * =============================================================================
+
  * Hardware Pinout (Pre-configured for your build):
  *   1.3" ST7789 240x240 SPI (No CS pin):
  *     VCC -> 3V3, GND -> GND, SCL -> GPIO 12, SDA -> GPIO 11,
@@ -21,4 +20,4 @@ TVA Timeline visualizer for esp32-s3
  * Board Settings (Arduino IDE):
  *   - Board: ESP32S3 Dev Module
  *   - USB CDC On Boot: Enabled (recommended for Serial Monitor IP readout)
- * =============================================================================
+
